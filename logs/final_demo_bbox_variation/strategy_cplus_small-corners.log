@@ -46,3 +46,93 @@ You have disabled the safety checker for <class 'diffusers.pipelines.stable_diff
 prompt: Add a person in a yellow vest
 grid: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_test_2_seed1234_grid.png
 baseline: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_test_2_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:00,  5.93it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 8190.12it/s]
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00, 12.77it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 12.25it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+index: 0
+prompt: Add a metallic spoon
+grid: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_0_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_0_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 7378.51it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:00, 14.75it/s]Loading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00, 10.59it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 12.14it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+index: 1
+prompt: Add a striped cat with gray and white fur, blue eyes, and a collar with a tag
+grid: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_1_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_1_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]Loading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00, 12.08it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 8132.11it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 12.31it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+index: 2
+prompt: Add a person in a yellow vest
+grid: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_2_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_2_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:01,  3.01it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 7759.68it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 14.59it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 12.24it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+index: 3
+prompt: add a cup
+grid: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_3_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_3_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]Loading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00, 12.00it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 7976.44it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 12.26it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+index: 4
+prompt: add a fire hydrant
+grid: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_4_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_4_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 6738.56it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00, 34.17it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 12.46it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+index: 5
+prompt: Add an old square TV
+grid: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_5_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_5_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 7655.84it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:00, 15.07it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 12.02it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 12.27it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+index: 6
+prompt: Add a yellow vintage truck
+grid: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_6_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_6_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 6883.74it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00, 23.57it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 12.37it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+index: 7
+prompt: Add a white, round clock
+grid: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_7_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_7_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 7030.32it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00, 18.08it/s]Loading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00,  9.48it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 12.35it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+index: 8
+prompt: add a sandwich
+grid: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_8_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_8_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 6854.07it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:00, 17.15it/s]Loading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00,  8.41it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 12.33it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+index: 9
+prompt: add a cow
+grid: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_9_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_cplus_small-corners/strategy_c_final_epoch_0010_step_002560_pipe_test_9_seed1234_baseline.png

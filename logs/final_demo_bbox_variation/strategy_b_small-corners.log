@@ -58,3 +58,113 @@ You have disabled the safety checker for <class 'diffusers.pipelines.stable_diff
 prompt: Add a person in a yellow vest
 grid: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_test_2_seed1234_grid.png
 baseline: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_test_2_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:02,  2.33it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 8300.69it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  6.68it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 10.22it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/home/zia/miniconda3/envs/DL_Final/lib/python3.11/site-packages/diffusers/loaders/unet.py:214: FutureWarning: `load_attn_procs` is deprecated and will be removed in version 0.40.0. Using the `load_attn_procs()` method has been deprecated and will be removed in a future version. Please use `load_lora_adapter()`.
+  deprecate("load_attn_procs", "0.40.0", deprecation_message)
+index: 0
+prompt: Add a metallic spoon
+grid: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_0_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_0_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 5889.99it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:00,  9.28it/s]Loading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00,  9.39it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 10.37it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/home/zia/miniconda3/envs/DL_Final/lib/python3.11/site-packages/diffusers/loaders/unet.py:214: FutureWarning: `load_attn_procs` is deprecated and will be removed in version 0.40.0. Using the `load_attn_procs()` method has been deprecated and will be removed in a future version. Please use `load_lora_adapter()`.
+  deprecate("load_attn_procs", "0.40.0", deprecation_message)
+index: 1
+prompt: Add a striped cat with gray and white fur, blue eyes, and a collar with a tag
+grid: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_1_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_1_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:00,  4.79it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 8134.53it/s]
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00, 10.86it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 10.67it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/home/zia/miniconda3/envs/DL_Final/lib/python3.11/site-packages/diffusers/loaders/unet.py:214: FutureWarning: `load_attn_procs` is deprecated and will be removed in version 0.40.0. Using the `load_attn_procs()` method has been deprecated and will be removed in a future version. Please use `load_lora_adapter()`.
+  deprecate("load_attn_procs", "0.40.0", deprecation_message)
+index: 2
+prompt: Add a person in a yellow vest
+grid: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_2_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_2_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:02,  2.29it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 7461.89it/s]
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00, 10.42it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 10.30it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/home/zia/miniconda3/envs/DL_Final/lib/python3.11/site-packages/diffusers/loaders/unet.py:214: FutureWarning: `load_attn_procs` is deprecated and will be removed in version 0.40.0. Using the `load_attn_procs()` method has been deprecated and will be removed in a future version. Please use `load_lora_adapter()`.
+  deprecate("load_attn_procs", "0.40.0", deprecation_message)
+index: 3
+prompt: add a cup
+grid: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_3_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_3_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 5336.02it/s]
+Loading pipeline components...:  33%|███▎      | 2/6 [00:00<00:00,  8.76it/s]Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  5.10it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 10.18it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/home/zia/miniconda3/envs/DL_Final/lib/python3.11/site-packages/diffusers/loaders/unet.py:214: FutureWarning: `load_attn_procs` is deprecated and will be removed in version 0.40.0. Using the `load_attn_procs()` method has been deprecated and will be removed in a future version. Please use `load_lora_adapter()`.
+  deprecate("load_attn_procs", "0.40.0", deprecation_message)
+index: 4
+prompt: add a fire hydrant
+grid: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_4_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_4_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 6841.69it/s]
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:00,  5.23it/s]Loading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00,  8.99it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 10.28it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/home/zia/miniconda3/envs/DL_Final/lib/python3.11/site-packages/diffusers/loaders/unet.py:214: FutureWarning: `load_attn_procs` is deprecated and will be removed in version 0.40.0. Using the `load_attn_procs()` method has been deprecated and will be removed in a future version. Please use `load_lora_adapter()`.
+  deprecate("load_attn_procs", "0.40.0", deprecation_message)
+index: 5
+prompt: Add an old square TV
+grid: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_5_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_5_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  9.52it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 7104.87it/s]
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00, 12.19it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 12.87it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/home/zia/miniconda3/envs/DL_Final/lib/python3.11/site-packages/diffusers/loaders/unet.py:214: FutureWarning: `load_attn_procs` is deprecated and will be removed in version 0.40.0. Using the `load_attn_procs()` method has been deprecated and will be removed in a future version. Please use `load_lora_adapter()`.
+  deprecate("load_attn_procs", "0.40.0", deprecation_message)
+index: 6
+prompt: Add a yellow vintage truck
+grid: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_6_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_6_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  5.81it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 5704.67it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 10.11it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/home/zia/miniconda3/envs/DL_Final/lib/python3.11/site-packages/diffusers/loaders/unet.py:214: FutureWarning: `load_attn_procs` is deprecated and will be removed in version 0.40.0. Using the `load_attn_procs()` method has been deprecated and will be removed in a future version. Please use `load_lora_adapter()`.
+  deprecate("load_attn_procs", "0.40.0", deprecation_message)
+index: 7
+prompt: Add a white, round clock
+grid: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_7_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_7_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:02,  2.34it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 8656.88it/s]
+Loading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00, 10.73it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 10.55it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/home/zia/miniconda3/envs/DL_Final/lib/python3.11/site-packages/diffusers/loaders/unet.py:214: FutureWarning: `load_attn_procs` is deprecated and will be removed in version 0.40.0. Using the `load_attn_procs()` method has been deprecated and will be removed in a future version. Please use `load_lora_adapter()`.
+  deprecate("load_attn_procs", "0.40.0", deprecation_message)
+index: 8
+prompt: add a sandwich
+grid: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_8_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_8_seed1234_baseline.png
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:02,  2.23it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 5043.21it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 11.90it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00,  9.78it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+/home/zia/miniconda3/envs/DL_Final/lib/python3.11/site-packages/diffusers/loaders/unet.py:214: FutureWarning: `load_attn_procs` is deprecated and will be removed in version 0.40.0. Using the `load_attn_procs()` method has been deprecated and will be removed in a future version. Please use `load_lora_adapter()`.
+  deprecate("load_attn_procs", "0.40.0", deprecation_message)
+index: 9
+prompt: add a cow
+grid: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_9_seed1234_grid.png
+baseline: results/final_demo_bbox_variation/strategy_b_small-corners/strategy_b_final_epoch_0010_step_002560_pipe_test_9_seed1234_baseline.png

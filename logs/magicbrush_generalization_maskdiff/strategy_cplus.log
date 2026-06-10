@@ -1,0 +1,1589 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 6926.83it/s]
+Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00, 28.73it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00,  9.57it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 10.63it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion_instruct_pix2pix.StableDiffusionInstructPix2PixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+index: 0
+prompt: edit some mountains in the background
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_0_seed1234_grid.png
+index: 1
+prompt: put the zebras next to a river
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_1_seed1234_grid.png
+index: 2
+prompt: Make the piece of paper hanging on the wall a mirror
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_2_seed1234_grid.png
+index: 3
+prompt: put an Easter basket on the desk
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_3_seed1234_grid.png
+index: 4
+prompt: What if the man was bald
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_4_seed1234_grid.png
+index: 5
+prompt: what if he had a angry mouth?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_5_seed1234_grid.png
+index: 6
+prompt: Have there be a dolphin jumping out of the water
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_6_seed1234_grid.png
+index: 7
+prompt: replace the baseball bat for a laser sword
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_7_seed1234_grid.png
+index: 8
+prompt: switch to a robot wearing armor
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_8_seed1234_grid.png
+index: 9
+prompt: make the cow smile
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_9_seed1234_grid.png
+index: 10
+prompt: make the cow lift its leg up
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_10_seed1234_grid.png
+index: 11
+prompt: let there be an old Greek monument
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_11_seed1234_grid.png
+index: 12
+prompt: change the dog for a cat
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_12_seed1234_grid.png
+index: 13
+prompt: change the background to a river
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_13_seed1234_grid.png
+index: 14
+prompt: swap the cupcake with a piece of cake
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_14_seed1234_grid.png
+index: 15
+prompt: turn the cell phone into a banana
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_15_seed1234_grid.png
+index: 16
+prompt: Let the faucet be turned on.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_16_seed1234_grid.png
+index: 17
+prompt: have the person jump over a tennis ball.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_17_seed1234_grid.png
+index: 18
+prompt: Have the person swing the racquet between his legs
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_18_seed1234_grid.png
+index: 19
+prompt: place a bag on the court
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_19_seed1234_grid.png
+index: 20
+prompt: Add a cruise ship to the ocean.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_20_seed1234_grid.png
+index: 21
+prompt: remove the yellow flowers
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_21_seed1234_grid.png
+index: 22
+prompt: let a rat sniff the broccoli
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_22_seed1234_grid.png
+index: 23
+prompt: add a plate of meat
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_23_seed1234_grid.png
+index: 24
+prompt: the ocean should have waves.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_24_seed1234_grid.png
+index: 25
+prompt: Change the cat to a rat.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_25_seed1234_grid.png
+index: 26
+prompt: Make the suitcase red.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_26_seed1234_grid.png
+index: 27
+prompt: replace the truck with a bus
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_27_seed1234_grid.png
+index: 28
+prompt: replace the american flag with a red flag
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_28_seed1234_grid.png
+index: 29
+prompt: let her bite the hot dog
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_29_seed1234_grid.png
+index: 30
+prompt: make her wear a baseball hat
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_30_seed1234_grid.png
+index: 31
+prompt: have a bird stand on the zebras head.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_31_seed1234_grid.png
+index: 32
+prompt: have the zebra bent over a hay pile
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_32_seed1234_grid.png
+index: 33
+prompt: have a bucket hang off the fence
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_33_seed1234_grid.png
+index: 34
+prompt: Let the zebra sit.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_34_seed1234_grid.png
+index: 35
+prompt: change the cat to a fox.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_35_seed1234_grid.png
+index: 36
+prompt: make the cat lick its nose
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_36_seed1234_grid.png
+index: 37
+prompt: Let the mirror turn into a window.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_37_seed1234_grid.png
+index: 38
+prompt: Make the man not swing but hold the bat down towards the ground.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_38_seed1234_grid.png
+index: 39
+prompt: Make the man's pants all white.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_39_seed1234_grid.png
+index: 40
+prompt: Make it a black sheep.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_40_seed1234_grid.png
+index: 41
+prompt: A dog should be near the sheep.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_41_seed1234_grid.png
+index: 42
+prompt: What if there is flowers on the vase on the toilet?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_42_seed1234_grid.png
+index: 43
+prompt: change the green ball to blue
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_43_seed1234_grid.png
+index: 44
+prompt: make the dog leaf
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_44_seed1234_grid.png
+index: 45
+prompt: add a dog bowl
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_45_seed1234_grid.png
+index: 46
+prompt: Let the player wear white socks.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_46_seed1234_grid.png
+index: 47
+prompt: swap the motorcycle for a car
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_47_seed1234_grid.png
+index: 48
+prompt: remove the tent and add a bonfire
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_48_seed1234_grid.png
+index: 49
+prompt: let the cat be white
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_49_seed1234_grid.png
+index: 50
+prompt: let the umbrella be striped
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_50_seed1234_grid.png
+index: 51
+prompt: remove the shoes
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_51_seed1234_grid.png
+index: 52
+prompt: change the flag of the united states for that of england
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_52_seed1234_grid.png
+index: 53
+prompt: add mickey's face
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_53_seed1234_grid.png
+index: 54
+prompt: add a rubber duck
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_54_seed1234_grid.png
+index: 55
+prompt: take away the skateboarders arms.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_55_seed1234_grid.png
+index: 56
+prompt: make the ramp cement
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_56_seed1234_grid.png
+index: 57
+prompt: add a street
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_57_seed1234_grid.png
+index: 58
+prompt: turn her hair white
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_58_seed1234_grid.png
+index: 59
+prompt: give her a skirt to wear
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_59_seed1234_grid.png
+index: 60
+prompt: change the stop sign to a welcome sign
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_60_seed1234_grid.png
+index: 61
+prompt: let it be a bullet train
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_61_seed1234_grid.png
+index: 62
+prompt: add a bird on the road
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_62_seed1234_grid.png
+index: 63
+prompt: change the color of the soccer ball.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_63_seed1234_grid.png
+index: 64
+prompt: remove middle fruit and put a cat in place
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_64_seed1234_grid.png
+index: 65
+prompt: put a robot tiger next to the bear
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_65_seed1234_grid.png
+index: 66
+prompt: let there be a crystal ball on the table
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_66_seed1234_grid.png
+index: 67
+prompt: let the ceiling have recessed lighting
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_67_seed1234_grid.png
+index: 68
+prompt: let there be a bedroom near the kitchen
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_68_seed1234_grid.png
+index: 69
+prompt: What if he is holding a cup?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_69_seed1234_grid.png
+index: 70
+prompt: add a plane in the sky
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_70_seed1234_grid.png
+index: 71
+prompt: remove the clouds
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_71_seed1234_grid.png
+index: 72
+prompt: Change the boy to a girl.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_72_seed1234_grid.png
+index: 73
+prompt: Put sunglasses on the girl.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_73_seed1234_grid.png
+index: 74
+prompt: It should be a notebook on the table.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_74_seed1234_grid.png
+index: 75
+prompt: Add a doctor.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_75_seed1234_grid.png
+index: 76
+prompt: remove the tomatoes from one sandwich
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_76_seed1234_grid.png
+index: 77
+prompt: let there be a stuffed panda
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_77_seed1234_grid.png
+index: 78
+prompt: remove the wooden frame
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_78_seed1234_grid.png
+index: 79
+prompt: let white animals stick their tongues out
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_79_seed1234_grid.png
+index: 80
+prompt: Remove the surfboards.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_80_seed1234_grid.png
+index: 81
+prompt: Have the instructor's jacket say "4" on it
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_81_seed1234_grid.png
+index: 82
+prompt: Have the instructor be wearing pink pants
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_82_seed1234_grid.png
+index: 83
+prompt: Let the zebra put its face up close to a tree.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_83_seed1234_grid.png
+index: 84
+prompt: Put a couch next to the window.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_84_seed1234_grid.png
+index: 85
+prompt: let the man be angry
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_85_seed1234_grid.png
+index: 86
+prompt: let the man be dressed in a dinner jacket
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_86_seed1234_grid.png
+index: 87
+prompt: change the tennis racket into a baseball bat
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_87_seed1234_grid.png
+index: 88
+prompt: Change the hat to a cowboy hat
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_88_seed1234_grid.png
+index: 89
+prompt: Replace all the food with a big pizza.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_89_seed1234_grid.png
+index: 90
+prompt: change the frisbee into a ball
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_90_seed1234_grid.png
+index: 91
+prompt: add a whale in the ocean
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_91_seed1234_grid.png
+index: 92
+prompt: add a dog barking near shore
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_92_seed1234_grid.png
+index: 93
+prompt: let the phone booth be red
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_93_seed1234_grid.png
+index: 94
+prompt: let the red building be white
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_94_seed1234_grid.png
+index: 95
+prompt: add a dog next to the car
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_95_seed1234_grid.png
+index: 96
+prompt: Have the man be wearing a kilt
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_96_seed1234_grid.png
+index: 97
+prompt: Add a giant wasp.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_97_seed1234_grid.png
+index: 98
+prompt: Let the person raise his arm.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_98_seed1234_grid.png
+index: 99
+prompt: place a cat in the counter
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_99_seed1234_grid.png
+index: 100
+prompt: remove the cloth from the chairs
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_100_seed1234_grid.png
+index: 101
+prompt: Add some orange juice inside the blender
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_101_seed1234_grid.png
+index: 102
+prompt: Add a vodka bottle
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_102_seed1234_grid.png
+index: 103
+prompt: Change it for some shot glasses
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_103_seed1234_grid.png
+index: 104
+prompt: He should be eating a watermelon
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_104_seed1234_grid.png
+index: 105
+prompt: Could he be in the forest?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_105_seed1234_grid.png
+index: 106
+prompt: Put a pond next to the elephant
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_106_seed1234_grid.png
+index: 107
+prompt: Give the zebra a single front leg.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_107_seed1234_grid.png
+index: 108
+prompt: Open the zebra's mouth.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_108_seed1234_grid.png
+index: 109
+prompt: Make her outfit black.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_109_seed1234_grid.png
+index: 110
+prompt: put a party hat on the dog
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_110_seed1234_grid.png
+index: 111
+prompt: make the frisbee blue
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_111_seed1234_grid.png
+index: 112
+prompt: Get rid of the spatula.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_112_seed1234_grid.png
+index: 113
+prompt: Make the cake vanilla.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_113_seed1234_grid.png
+index: 114
+prompt: Make the roses into tulips.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_114_seed1234_grid.png
+index: 115
+prompt: Place a red warning sign saying "Stop"
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_115_seed1234_grid.png
+index: 116
+prompt: Have the woman be wearing a beret
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_116_seed1234_grid.png
+index: 117
+prompt: make the motorcycles and cars pink
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_117_seed1234_grid.png
+index: 118
+prompt: put a hot air balloon in the background
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_118_seed1234_grid.png
+index: 119
+prompt: add a cotton candy machine
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_119_seed1234_grid.png
+index: 120
+prompt: close her eyes
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_120_seed1234_grid.png
+index: 121
+prompt: remove the person behind the woman
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_121_seed1234_grid.png
+index: 122
+prompt: make the woman clap
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_122_seed1234_grid.png
+index: 123
+prompt: put another freezer on the truck
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_123_seed1234_grid.png
+index: 124
+prompt: open the door of the truck
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_124_seed1234_grid.png
+index: 125
+prompt: make the people angry
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_125_seed1234_grid.png
+index: 126
+prompt: Can we have a blue airplane?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_126_seed1234_grid.png
+index: 127
+prompt: Could it be a pond next to the airfield?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_127_seed1234_grid.png
+index: 128
+prompt: Make the donut a cupcake.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_128_seed1234_grid.png
+index: 129
+prompt: Replace the coffee with beer.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_129_seed1234_grid.png
+index: 130
+prompt: Put a rat on the counter.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_130_seed1234_grid.png
+index: 131
+prompt: make the dog howl
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_131_seed1234_grid.png
+index: 132
+prompt: let the planters be made of cast stone
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_132_seed1234_grid.png
+index: 133
+prompt: let the planters have fruit trees in it
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_133_seed1234_grid.png
+index: 134
+prompt: Let's add a monitor on the wall.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_134_seed1234_grid.png
+index: 135
+prompt: change the carrot into broccoli
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_135_seed1234_grid.png
+index: 136
+prompt: Change the clock to a TV.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_136_seed1234_grid.png
+index: 137
+prompt: Put a show about cats on the TV.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_137_seed1234_grid.png
+index: 138
+prompt: make the two men fall
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_138_seed1234_grid.png
+index: 139
+prompt: add white flowers on the lawn
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_139_seed1234_grid.png
+index: 140
+prompt: make the sky rain
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_140_seed1234_grid.png
+index: 141
+prompt: change the double deck bus to a truck
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_141_seed1234_grid.png
+index: 142
+prompt: add a pedestrian
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_142_seed1234_grid.png
+index: 143
+prompt: the boy should be holding a banana.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_143_seed1234_grid.png
+index: 144
+prompt: Can the man hold bananas too?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_144_seed1234_grid.png
+index: 145
+prompt: There should be no dolls in the room.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_145_seed1234_grid.png
+index: 146
+prompt: Add a few balloons to the room.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_146_seed1234_grid.png
+index: 147
+prompt: Have there be trees in the background
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_147_seed1234_grid.png
+index: 148
+prompt: let a dog stand on its hind legs
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_148_seed1234_grid.png
+index: 149
+prompt: let the table have no items on it
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_149_seed1234_grid.png
+index: 150
+prompt: let the shelf be empty
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_150_seed1234_grid.png
+index: 151
+prompt: Replace the frisbee with a ball.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_151_seed1234_grid.png
+index: 152
+prompt: let it be a single sink
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_152_seed1234_grid.png
+index: 153
+prompt: let the window show a view of skyscrapers
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_153_seed1234_grid.png
+index: 154
+prompt: let a cat lick its paw
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_154_seed1234_grid.png
+index: 155
+prompt: change the teddy bear into a ship
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_155_seed1234_grid.png
+index: 156
+prompt: get rid of the framed pictures
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_156_seed1234_grid.png
+index: 157
+prompt: and rum bottles
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_157_seed1234_grid.png
+index: 158
+prompt: Make the plate blue.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_158_seed1234_grid.png
+index: 159
+prompt: Make the fruits whole.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_159_seed1234_grid.png
+index: 160
+prompt: Have the cow wear a hat.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_160_seed1234_grid.png
+index: 161
+prompt: put a computer on the kitchen
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_161_seed1234_grid.png
+index: 162
+prompt: leave only one stool
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_162_seed1234_grid.png
+index: 163
+prompt: let the sign show an address
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_163_seed1234_grid.png
+index: 164
+prompt: add a red flag above the sign
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_164_seed1234_grid.png
+index: 165
+prompt: add white geese in the sky
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_165_seed1234_grid.png
+index: 166
+prompt: have the sun rise instead of set.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_166_seed1234_grid.png
+index: 167
+prompt: make two parasailers instead of one.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_167_seed1234_grid.png
+index: 168
+prompt: make the ground a forest instead of a slope.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_168_seed1234_grid.png
+index: 169
+prompt: swap the cats for a fox
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_169_seed1234_grid.png
+index: 170
+prompt: fill the table with cakes
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_170_seed1234_grid.png
+index: 171
+prompt: add water and flowers in the tub
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_171_seed1234_grid.png
+index: 172
+prompt: let the floor be made of hardwood
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_172_seed1234_grid.png
+index: 173
+prompt: let the man have legs up in air
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_173_seed1234_grid.png
+index: 174
+prompt: let the man wear a helmet
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_174_seed1234_grid.png
+index: 175
+prompt: let there be a giant snowball next to the man
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_175_seed1234_grid.png
+index: 176
+prompt: change the male player for a female
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_176_seed1234_grid.png
+index: 177
+prompt: remove bananas and add grapes
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_177_seed1234_grid.png
+index: 178
+prompt: Turn the all street lights green.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_178_seed1234_grid.png
+index: 179
+prompt: Put traffic cones in the street.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_179_seed1234_grid.png
+index: 180
+prompt: change the fan into a chandelier
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_180_seed1234_grid.png
+index: 181
+prompt: let curtains be closed on the window
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_181_seed1234_grid.png
+index: 182
+prompt: let the table have sofas near the dining table
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_182_seed1234_grid.png
+index: 183
+prompt: Have one of the children be blowing bubbles
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_183_seed1234_grid.png
+index: 184
+prompt: remove the table and add an aquarium
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_184_seed1234_grid.png
+index: 185
+prompt: place a penguin in the picture
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_185_seed1234_grid.png
+index: 186
+prompt: Change the bicycle to a blue bicycle
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_186_seed1234_grid.png
+index: 187
+prompt: The lid of a toilet should be open.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_187_seed1234_grid.png
+index: 188
+prompt: Put a vase of flowers in the sink.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_188_seed1234_grid.png
+index: 189
+prompt: It should it be a window on the bathroom.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_189_seed1234_grid.png
+index: 190
+prompt: Make it a slice of pizza instead of the sandwich.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_190_seed1234_grid.png
+index: 191
+prompt: There should be some cutlery on the table.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_191_seed1234_grid.png
+index: 192
+prompt: remove the guts in the tennis racket
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_192_seed1234_grid.png
+index: 193
+prompt: make a hand hold the racket
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_193_seed1234_grid.png
+index: 194
+prompt: let a flock of birds fly in the sky
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_194_seed1234_grid.png
+index: 195
+prompt: let the stop light be a spear
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_195_seed1234_grid.png
+index: 196
+prompt: let the street be flooded
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_196_seed1234_grid.png
+index: 197
+prompt: let a cop stand on the side
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_197_seed1234_grid.png
+index: 198
+prompt: Have there be a bottle behind the vegetables
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_198_seed1234_grid.png
+index: 199
+prompt: make one fruit have a face
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_199_seed1234_grid.png
+index: 200
+prompt: put a party hat on the fruit with a face
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_200_seed1234_grid.png
+index: 201
+prompt: Can it be just a woman and a child?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_201_seed1234_grid.png
+index: 202
+prompt: Can you put a city on the background?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_202_seed1234_grid.png
+index: 203
+prompt: Put a car next to the child.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_203_seed1234_grid.png
+index: 204
+prompt: Have there be a unicorn on the back of the woman's shirt
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_204_seed1234_grid.png
+index: 205
+prompt: What if the man was standing?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_205_seed1234_grid.png
+index: 206
+prompt: remove the computer and add a coffee machine
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_206_seed1234_grid.png
+index: 207
+prompt: remove one chair
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_207_seed1234_grid.png
+index: 208
+prompt: let the baseball glove be red
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_208_seed1234_grid.png
+index: 209
+prompt: add a sparrow
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_209_seed1234_grid.png
+index: 210
+prompt: let the yellow hat be red
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_210_seed1234_grid.png
+index: 211
+prompt: It should be a chocolate cake on the plate.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_211_seed1234_grid.png
+index: 212
+prompt: Put a glass of juice next to the plate.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_212_seed1234_grid.png
+index: 213
+prompt: Can it be a red plate?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_213_seed1234_grid.png
+index: 214
+prompt: Have a gorilla sit at the dinner table.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_214_seed1234_grid.png
+index: 215
+prompt: Replace the greens with onions.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_215_seed1234_grid.png
+index: 216
+prompt: Replace the fruit with more veggies.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_216_seed1234_grid.png
+index: 217
+prompt: Put in different kinds of cheese instead of crackers.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_217_seed1234_grid.png
+index: 218
+prompt: let the bed be wooden
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_218_seed1234_grid.png
+index: 219
+prompt: let the tiled floor be made of plain granite
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_219_seed1234_grid.png
+index: 220
+prompt: make a cat jump onto a bed
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_220_seed1234_grid.png
+index: 221
+prompt: Add a cat falling out of a tree.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_221_seed1234_grid.png
+index: 222
+prompt: Put a wedding cake on one of the tables.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_222_seed1234_grid.png
+index: 223
+prompt: Put a fountain in front of the restaurant.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_223_seed1234_grid.png
+index: 224
+prompt: make the stop sing an animal sign
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_224_seed1234_grid.png
+index: 225
+prompt: add another cup of water
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_225_seed1234_grid.png
+index: 226
+prompt: make the plate empty
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_226_seed1234_grid.png
+index: 227
+prompt: get rid of the bananas
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_227_seed1234_grid.png
+index: 228
+prompt: leave only oranges
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_228_seed1234_grid.png
+index: 229
+prompt: Make the doll wear a hat.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_229_seed1234_grid.png
+index: 230
+prompt: change the knife to a chainsaw
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_230_seed1234_grid.png
+index: 231
+prompt: change the pizza into a cake
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_231_seed1234_grid.png
+index: 232
+prompt: change the bowl of fruit into a plate of salad
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_232_seed1234_grid.png
+index: 233
+prompt: let the cat have its eyes closed
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_233_seed1234_grid.png
+index: 234
+prompt: add a woman inside the car
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_234_seed1234_grid.png
+index: 235
+prompt: add luggage on top of the car
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_235_seed1234_grid.png
+index: 236
+prompt: remove a giraffe
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_236_seed1234_grid.png
+index: 237
+prompt: let the umbrella have stripes
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_237_seed1234_grid.png
+index: 238
+prompt: let a bird fly nearby
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_238_seed1234_grid.png
+index: 239
+prompt: let the cat sleep
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_239_seed1234_grid.png
+index: 240
+prompt: awake the dog and give it brown eyes
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_240_seed1234_grid.png
+index: 241
+prompt: let the dog yawn
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_241_seed1234_grid.png
+index: 242
+prompt: put a face mask on one of the players
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_242_seed1234_grid.png
+index: 243
+prompt: put a helmet on the player's haed
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_243_seed1234_grid.png
+index: 244
+prompt: Add a dear on the grass.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_244_seed1234_grid.png
+index: 245
+prompt: Put a big rock next to the cow.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_245_seed1234_grid.png
+index: 246
+prompt: Can we have a pond next to the cart?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_246_seed1234_grid.png
+index: 247
+prompt: Can we put a hand on the door?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_247_seed1234_grid.png
+index: 248
+prompt: Put a drawing of a rat next to the hand.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_248_seed1234_grid.png
+index: 249
+prompt: The door could be cracked.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_249_seed1234_grid.png
+index: 250
+prompt: Have the woman be wearing a blue tank top
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_250_seed1234_grid.png
+index: 251
+prompt: Change the woman's hair to blonde
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_251_seed1234_grid.png
+index: 252
+prompt: add flowers in the girl's hair
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_252_seed1234_grid.png
+index: 253
+prompt: add binary code on the computer
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_253_seed1234_grid.png
+index: 254
+prompt: it should be a tennis ball on the glove.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_254_seed1234_grid.png
+index: 255
+prompt: The background should be a ocean.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_255_seed1234_grid.png
+index: 256
+prompt: Could it be two balls?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_256_seed1234_grid.png
+index: 257
+prompt: Let the people sit down.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_257_seed1234_grid.png
+index: 258
+prompt: Remove the motorcyclist.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_258_seed1234_grid.png
+index: 259
+prompt: turn the pizza into a croissant
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_259_seed1234_grid.png
+index: 260
+prompt: change the orange into kiwi fruit
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_260_seed1234_grid.png
+index: 261
+prompt: let it be a mushroom salad
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_261_seed1234_grid.png
+index: 262
+prompt: make one of the shoes black
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_262_seed1234_grid.png
+index: 263
+prompt: What if the man had a hat?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_263_seed1234_grid.png
+index: 264
+prompt: What if the vegetables are in a bowl?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_264_seed1234_grid.png
+index: 265
+prompt: Let's add a drawing of a flower to the fridge.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_265_seed1234_grid.png
+index: 266
+prompt: Let the sun shine.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_266_seed1234_grid.png
+index: 267
+prompt: It could be a microwave next to the woman.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_267_seed1234_grid.png
+index: 268
+prompt: Can it be a boy not a girl?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_268_seed1234_grid.png
+index: 269
+prompt: Could the woman hold a banana?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_269_seed1234_grid.png
+index: 270
+prompt: Let the vehicle be replaced by a bicycle.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_270_seed1234_grid.png
+index: 271
+prompt: A girl is eating cereal.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_271_seed1234_grid.png
+index: 272
+prompt: Let the woman drink wine.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_272_seed1234_grid.png
+index: 273
+prompt: add a bus station
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_273_seed1234_grid.png
+index: 274
+prompt: Add people
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_274_seed1234_grid.png
+index: 275
+prompt: Add an airplane
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_275_seed1234_grid.png
+index: 276
+prompt: What if the boy was bald?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_276_seed1234_grid.png
+index: 277
+prompt: Let a forest be the background.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_277_seed1234_grid.png
+index: 278
+prompt: Let the player wear a red hat.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_278_seed1234_grid.png
+index: 279
+prompt: change the toothpicks into candles
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_279_seed1234_grid.png
+index: 280
+prompt: let the plate be made of glass
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_280_seed1234_grid.png
+index: 281
+prompt: let the sandwich be vegan
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_281_seed1234_grid.png
+index: 282
+prompt: give the girl a baseball bat instead of a racket
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_282_seed1234_grid.png
+index: 283
+prompt: remove the tennis ball
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_283_seed1234_grid.png
+index: 284
+prompt: give her a baseball cap
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_284_seed1234_grid.png
+index: 285
+prompt: get rid of the racket
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_285_seed1234_grid.png
+index: 286
+prompt: give her jean pants
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_286_seed1234_grid.png
+index: 287
+prompt: Add a cyclist on the street
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_287_seed1234_grid.png
+index: 288
+prompt: Change the bus for a school bus
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_288_seed1234_grid.png
+index: 289
+prompt: Add a dog walking in front of the guy
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_289_seed1234_grid.png
+index: 290
+prompt: Can it be a cake on the plate?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_290_seed1234_grid.png
+index: 291
+prompt: Put a donut next to the cake.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_291_seed1234_grid.png
+index: 292
+prompt: Can we have a glass of soda next to the plate?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_292_seed1234_grid.png
+index: 293
+prompt: Let the cat have a short tail.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_293_seed1234_grid.png
+index: 294
+prompt: Replace it with a black dog.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_294_seed1234_grid.png
+index: 295
+prompt: Remove one of its eyes.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_295_seed1234_grid.png
+index: 296
+prompt: Give it a hat.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_296_seed1234_grid.png
+index: 297
+prompt: Let the woman smile.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_297_seed1234_grid.png
+index: 298
+prompt: Let's add a rat next to the pizza.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_298_seed1234_grid.png
+index: 299
+prompt: Change the hair color to pink.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_299_seed1234_grid.png
+index: 300
+prompt: Put a whale in the water.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_300_seed1234_grid.png
+index: 301
+prompt: Put a policeman in the intersection.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_301_seed1234_grid.png
+index: 302
+prompt: turn the remote into a pizza
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_302_seed1234_grid.png
+index: 303
+prompt: give the man glasses
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_303_seed1234_grid.png
+index: 304
+prompt: Let the jam be changed to strawberry one.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_304_seed1234_grid.png
+index: 305
+prompt: Add a turtle.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_305_seed1234_grid.png
+index: 306
+prompt: change the wooden cabinetry to steel
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_306_seed1234_grid.png
+index: 307
+prompt: change the wood floor to tiled floor
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_307_seed1234_grid.png
+index: 308
+prompt: add soda cans on the counter
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_308_seed1234_grid.png
+index: 309
+prompt: let there be pigs in the pen
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_309_seed1234_grid.png
+index: 310
+prompt: remove the fence
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_310_seed1234_grid.png
+index: 311
+prompt: let a child point at the animals
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_311_seed1234_grid.png
+index: 312
+prompt: let the horse eat a carrot without the bag
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_312_seed1234_grid.png
+index: 313
+prompt: let a penguin look at the horse
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_313_seed1234_grid.png
+index: 314
+prompt: let the horse close its eyes
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_314_seed1234_grid.png
+index: 315
+prompt: let the woman cry
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_315_seed1234_grid.png
+index: 316
+prompt: let the woman have blonde hair
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_316_seed1234_grid.png
+index: 317
+prompt: let the woman hold a cup
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_317_seed1234_grid.png
+index: 318
+prompt: let the fruit be sliced bananas
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_318_seed1234_grid.png
+index: 319
+prompt: let a plate contain sliced bread
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_319_seed1234_grid.png
+index: 320
+prompt: let the plates be on a wooden table
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_320_seed1234_grid.png
+index: 321
+prompt: change the stuffed toys into rubber duckies
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_321_seed1234_grid.png
+index: 322
+prompt: let the dogs sleep in a basket
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_322_seed1234_grid.png
+index: 323
+prompt: let a spider be in the basket
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_323_seed1234_grid.png
+index: 324
+prompt: Change the text on the parking meter to say "NO"
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_324_seed1234_grid.png
+index: 325
+prompt: Have there be a digital display on the parking meters
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_325_seed1234_grid.png
+index: 326
+prompt: Give the bird a long tail.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_326_seed1234_grid.png
+index: 327
+prompt: Add flowers
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_327_seed1234_grid.png
+index: 328
+prompt: Have baby birds follow the large bird.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_328_seed1234_grid.png
+index: 329
+prompt: Change the table's color to red
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_329_seed1234_grid.png
+index: 330
+prompt: Let's give him a yellow shirt
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_330_seed1234_grid.png
+index: 331
+prompt: Change the swimsuit color to green
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_331_seed1234_grid.png
+index: 332
+prompt: Let the arabic writing be changed to Chinese.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_332_seed1234_grid.png
+index: 333
+prompt: add a car instead of motorcycles
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_333_seed1234_grid.png
+index: 334
+prompt: edit the background by removing the museum and placing a castle
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_334_seed1234_grid.png
+index: 335
+prompt: Replace the stuffed animals with a pillow.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_335_seed1234_grid.png
+index: 336
+prompt: Let the monitor turn black.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_336_seed1234_grid.png
+index: 337
+prompt: replace the donuts with fruits
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_337_seed1234_grid.png
+index: 338
+prompt: let a woman in a bridal gown stand near the cake
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_338_seed1234_grid.png
+index: 339
+prompt: let there be heart shaped balloons
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_339_seed1234_grid.png
+index: 340
+prompt: Let's add a cat on the roof.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_340_seed1234_grid.png
+index: 341
+prompt: Let the fence be made of wood.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_341_seed1234_grid.png
+index: 342
+prompt: let the cat wear a bow tie instead of a tie
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_342_seed1234_grid.png
+index: 343
+prompt: let the cat have blue eyes
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_343_seed1234_grid.png
+index: 344
+prompt: let the cat lay on a wooden floor instead of a carpet
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_344_seed1234_grid.png
+index: 345
+prompt: remove the ball
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_345_seed1234_grid.png
+index: 346
+prompt: remove the bat
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_346_seed1234_grid.png
+index: 347
+prompt: remove the batter
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_347_seed1234_grid.png
+index: 348
+prompt: let the woman kiss
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_348_seed1234_grid.png
+index: 349
+prompt: let the woman make a heart sign with her hands
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_349_seed1234_grid.png
+index: 350
+prompt: let the bowl have chocolate sauce
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_350_seed1234_grid.png
+index: 351
+prompt: Open the lid of a toilet.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_351_seed1234_grid.png
+index: 352
+prompt: replace the chocolate with berries
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_352_seed1234_grid.png
+index: 353
+prompt: add a lizard on the counter
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_353_seed1234_grid.png
+index: 354
+prompt: let the plate contain ice cream
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_354_seed1234_grid.png
+index: 355
+prompt: get rid of the cat
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_355_seed1234_grid.png
+index: 356
+prompt: put a vase on top of the table
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_356_seed1234_grid.png
+index: 357
+prompt: get rid of the vase on top of the table
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_357_seed1234_grid.png
+index: 358
+prompt: Let's add a cowboy hat to the giraffe.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_358_seed1234_grid.png
+index: 359
+prompt: Let's add a dog in the grass.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_359_seed1234_grid.png
+index: 360
+prompt: let a cat be near the hydrant
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_360_seed1234_grid.png
+index: 361
+prompt: let the hydrant be small and red
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_361_seed1234_grid.png
+index: 362
+prompt: change the fire truck into a pickup truck
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_362_seed1234_grid.png
+index: 363
+prompt: swap the kites with drones
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_363_seed1234_grid.png
+index: 364
+prompt: turn the mountain in a waterfall
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_364_seed1234_grid.png
+index: 365
+prompt: a parakeet should be sitting on the knit item
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_365_seed1234_grid.png
+index: 366
+prompt: a cat should be watching the parakeet while sitting in a flower pot
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_366_seed1234_grid.png
+index: 367
+prompt: the cat should have a hat on
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_367_seed1234_grid.png
+index: 368
+prompt: Make the apples green
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_368_seed1234_grid.png
+index: 369
+prompt: Get rid of the jar of cookies
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_369_seed1234_grid.png
+index: 370
+prompt: Make the cake a chocolate cake
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_370_seed1234_grid.png
+index: 371
+prompt: Let the man press the keyboard.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_371_seed1234_grid.png
+index: 372
+prompt: What if the child was holding a bottle of peper?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_372_seed1234_grid.png
+index: 373
+prompt: What if there was a drawing of a bird on his shirt?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_373_seed1234_grid.png
+index: 374
+prompt: The car should be white.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_374_seed1234_grid.png
+index: 375
+prompt: Put a red sign insted of the bike.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_375_seed1234_grid.png
+index: 376
+prompt: Put a ball on the sidewalk.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_376_seed1234_grid.png
+index: 377
+prompt: Change the trees to palm trees
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_377_seed1234_grid.png
+index: 378
+prompt: remove the people
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_378_seed1234_grid.png
+index: 379
+prompt: put a parking meter next to the bus
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_379_seed1234_grid.png
+index: 380
+prompt: Put a penguin near the polar bears.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_380_seed1234_grid.png
+index: 381
+prompt: change the clock tower to a bell tower
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_381_seed1234_grid.png
+index: 382
+prompt: let the patch of flowers be daffodils
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_382_seed1234_grid.png
+index: 383
+prompt: add a rocket in the sky
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_383_seed1234_grid.png
+index: 384
+prompt: let the surfboard be green
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_384_seed1234_grid.png
+index: 385
+prompt: remove the words
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_385_seed1234_grid.png
+index: 386
+prompt: add a shark next to the surfboard
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_386_seed1234_grid.png
+index: 387
+prompt: Have a cruise ship pull into the harbor.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_387_seed1234_grid.png
+index: 388
+prompt: Add hot air balloons
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_388_seed1234_grid.png
+index: 389
+prompt: let the kid sleep
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_389_seed1234_grid.png
+index: 390
+prompt: give the person a bowl
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_390_seed1234_grid.png
+index: 391
+prompt: let the older man have dark hair
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_391_seed1234_grid.png
+index: 392
+prompt: let the ladies wear red dresses
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_392_seed1234_grid.png
+index: 393
+prompt: let the older man wear a cowboy hat
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_393_seed1234_grid.png
+index: 394
+prompt: Make the man's top blue.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_394_seed1234_grid.png
+index: 395
+prompt: Remove the frisbee.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_395_seed1234_grid.png
+index: 396
+prompt: Make all the grass green.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_396_seed1234_grid.png
+index: 397
+prompt: remove the yellow letters
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_397_seed1234_grid.png
+index: 398
+prompt: change the USA flag into a Japanese flag
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_398_seed1234_grid.png
+index: 399
+prompt: let a pilot walk next to the plane
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_399_seed1234_grid.png
+index: 400
+prompt: Let the van turn black.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_400_seed1234_grid.png
+index: 401
+prompt: Split the top layer so there's an extra one.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_401_seed1234_grid.png
+index: 402
+prompt: Put bride and groom toppers on it.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_402_seed1234_grid.png
+index: 403
+prompt: Remove the frosting between layers.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_403_seed1234_grid.png
+index: 404
+prompt: put a tennis racket next to the bat
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_404_seed1234_grid.png
+index: 405
+prompt: get rid of the baseball bat
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_405_seed1234_grid.png
+index: 406
+prompt: let there be a game show on TV
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_406_seed1234_grid.png
+index: 407
+prompt: let there be granite floor in the kitchen
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_407_seed1234_grid.png
+index: 408
+prompt: let the cabinets be made of dark wood
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_408_seed1234_grid.png
+index: 409
+prompt: turn the frisbee into a soccer ball
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_409_seed1234_grid.png
+index: 410
+prompt: let the dog have a newspaper in its mouth
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_410_seed1234_grid.png
+index: 411
+prompt: let there be potted plant
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_411_seed1234_grid.png
+index: 412
+prompt: Make the zebra a regular horse.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_412_seed1234_grid.png
+index: 413
+prompt: Let the blood orange be swapped with an apple.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_413_seed1234_grid.png
+index: 414
+prompt: change the ski gear into a scuba gear
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_414_seed1234_grid.png
+index: 415
+prompt: let the tree be conifers
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_415_seed1234_grid.png
+index: 416
+prompt: add a polar bear
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_416_seed1234_grid.png
+index: 417
+prompt: let the man cut pizza with a knife
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_417_seed1234_grid.png
+index: 418
+prompt: make it a pepperoni pizza
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_418_seed1234_grid.png
+index: 419
+prompt: let the man have a tattoo on his hand
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_419_seed1234_grid.png
+index: 420
+prompt: Let the bluebery cake be topped with chocolate syrup.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_420_seed1234_grid.png
+index: 421
+prompt: Let the drink be replaced by a glass of milk.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_421_seed1234_grid.png
+index: 422
+prompt: change the truck into a taxi
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_422_seed1234_grid.png
+index: 423
+prompt: let a herd of sheep block the taxi
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_423_seed1234_grid.png
+index: 424
+prompt: change the trees at the back into palm trees
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_424_seed1234_grid.png
+index: 425
+prompt: put strawberry on the plate
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_425_seed1234_grid.png
+index: 426
+prompt: leave nothing on top of the cheesecake
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_426_seed1234_grid.png
+index: 427
+prompt: make the man ride a motorcycle instead of a bicycle
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_427_seed1234_grid.png
+index: 428
+prompt: swap the surfboard for a skateboard
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_428_seed1234_grid.png
+index: 429
+prompt: let the couch be an expensive leather one
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_429_seed1234_grid.png
+index: 430
+prompt: let the window show a garden
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_430_seed1234_grid.png
+index: 431
+prompt: let the ceiling have wooden beams
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_431_seed1234_grid.png
+index: 432
+prompt: change the fire truck into a battle tank
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_432_seed1234_grid.png
+index: 433
+prompt: let a man run towards the tank
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_433_seed1234_grid.png
+index: 434
+prompt: let there be an oak tree
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_434_seed1234_grid.png
+index: 435
+prompt: Let's add a dog next to the cows.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_435_seed1234_grid.png
+index: 436
+prompt: Add a cup of coffee.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_436_seed1234_grid.png
+index: 437
+prompt: Remove the salad on the side.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_437_seed1234_grid.png
+index: 438
+prompt: Let a green towel be hung in the bathroom.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_438_seed1234_grid.png
+index: 439
+prompt: Add cookies to the tray.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_439_seed1234_grid.png
+index: 440
+prompt: change the bag of chips into a backpack
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_440_seed1234_grid.png
+index: 441
+prompt: remove the playstation controller
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_441_seed1234_grid.png
+index: 442
+prompt: Remove one of the pizzas.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_442_seed1234_grid.png
+index: 443
+prompt: Change the toppings to pepperoni and cheese.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_443_seed1234_grid.png
+index: 444
+prompt: put a lion in the place of the donkey
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_444_seed1234_grid.png
+index: 445
+prompt: turn the basin into a plastic pool
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_445_seed1234_grid.png
+index: 446
+prompt: let the ship be blue
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_446_seed1234_grid.png
+index: 447
+prompt: add a cat
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_447_seed1234_grid.png
+index: 448
+prompt: add a table in front
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_448_seed1234_grid.png
+index: 449
+prompt: Have there be a basket of fruit on the counter
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_449_seed1234_grid.png
+index: 450
+prompt: take the objects off the dresser
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_450_seed1234_grid.png
+index: 451
+prompt: change kids to men
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_451_seed1234_grid.png
+index: 452
+prompt: add a dog catching a ball
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_452_seed1234_grid.png
+index: 453
+prompt: add a rainbow in the sky
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_453_seed1234_grid.png
+index: 454
+prompt: Put popcorn in the plate.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_454_seed1234_grid.png
+index: 455
+prompt: Make the dog's eyes closed.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_455_seed1234_grid.png
+index: 456
+prompt: put skis on the wheel
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_456_seed1234_grid.png
+index: 457
+prompt: Put a wooden floor on the kitchen.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_457_seed1234_grid.png
+index: 458
+prompt: put a table on the kitchen.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_458_seed1234_grid.png
+index: 459
+prompt: Put a microwave on the counter.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_459_seed1234_grid.png
+index: 460
+prompt: Let the carpet be changed to wooden floor.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_460_seed1234_grid.png
+index: 461
+prompt: An airplane is smoking from the cockpit.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_461_seed1234_grid.png
+index: 462
+prompt: It should be just one cow.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_462_seed1234_grid.png
+index: 463
+prompt: Could it be a river on the background?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_463_seed1234_grid.png
+index: 464
+prompt: Add a goat next to the cow.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_464_seed1234_grid.png
+index: 465
+prompt: change the tea into cappuccino
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_465_seed1234_grid.png
+index: 466
+prompt: change the sandwich to salad
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_466_seed1234_grid.png
+index: 467
+prompt: add a bottle of sauce
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_467_seed1234_grid.png
+index: 468
+prompt: Make the plane further away.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_468_seed1234_grid.png
+index: 469
+prompt: Replace the cart with an upright one.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_469_seed1234_grid.png
+index: 470
+prompt: Replace the traffic meter with a pole.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_470_seed1234_grid.png
+index: 471
+prompt: Put a puppy in the cart.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_471_seed1234_grid.png
+index: 472
+prompt: There should be a tree on the front.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_472_seed1234_grid.png
+index: 473
+prompt: It should be a mountain in the background.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_473_seed1234_grid.png
+index: 474
+prompt: The trash can should be blue.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_474_seed1234_grid.png
+index: 475
+prompt: cover the bread with sauce and salad
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_475_seed1234_grid.png
+index: 476
+prompt: add a glass of water
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_476_seed1234_grid.png
+index: 477
+prompt: change the fork to a spoon
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_477_seed1234_grid.png
+index: 478
+prompt: have a fly sit on the laptop
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_478_seed1234_grid.png
+index: 479
+prompt: Make the scarf multi-colored.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_479_seed1234_grid.png
+index: 480
+prompt: Make the woman smile.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_480_seed1234_grid.png
+index: 481
+prompt: Make the woman's hair more straightened out.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_481_seed1234_grid.png
+index: 482
+prompt: change the vegetables into broccoli
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_482_seed1234_grid.png
+index: 483
+prompt: let the sandwiches be changed to risotto
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_483_seed1234_grid.png
+index: 484
+prompt: let the apples be changed to orange slices
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_484_seed1234_grid.png
+index: 485
+prompt: Let water run from the faucet.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_485_seed1234_grid.png
+index: 486
+prompt: Remove the car.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_486_seed1234_grid.png
+index: 487
+prompt: Replace the sign with a stop sign.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_487_seed1234_grid.png
+index: 488
+prompt: Put a squirrel on top of the sign.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_488_seed1234_grid.png
+index: 489
+prompt: make the woman hold a camera
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_489_seed1234_grid.png
+index: 490
+prompt: give the woman another camera
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_490_seed1234_grid.png
+index: 491
+prompt: let the cup contain flowers
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_491_seed1234_grid.png
+index: 492
+prompt: let there be a bug on the wood
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_492_seed1234_grid.png
+index: 493
+prompt: change the scooter into a skateboard
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_493_seed1234_grid.png
+index: 494
+prompt: let the tree have lush green leaves
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_494_seed1234_grid.png
+index: 495
+prompt: let the boy wear a superhero costume
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_495_seed1234_grid.png
+index: 496
+prompt: change the Washington Monument with the Statue of Liberty
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_496_seed1234_grid.png
+index: 497
+prompt: add flying eagles over the statue
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_497_seed1234_grid.png
+index: 498
+prompt: change the recording devices to makeup
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_498_seed1234_grid.png
+index: 499
+prompt: change the laptop into a makeup tray.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_499_seed1234_grid.png
+index: 500
+prompt: make the wood desk a white table.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_500_seed1234_grid.png
+index: 501
+prompt: Change the flowers on the wallet to be white
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_501_seed1234_grid.png
+index: 502
+prompt: Have there be a bee on the wallet
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_502_seed1234_grid.png
+index: 503
+prompt: Put a pond next to the cows.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_503_seed1234_grid.png
+index: 504
+prompt: Can we have mountains on the background?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_504_seed1234_grid.png
+index: 505
+prompt: Put a horse insted of the goats.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_505_seed1234_grid.png
+index: 506
+prompt: Let the elephant turn young.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_506_seed1234_grid.png
+index: 507
+prompt: take the papers out the table
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_507_seed1234_grid.png
+index: 508
+prompt: Make the glass of water a to go cup.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_508_seed1234_grid.png
+index: 509
+prompt: Change the tables to a playland.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_509_seed1234_grid.png
+index: 510
+prompt: change the red lights to green lights
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_510_seed1234_grid.png
+index: 511
+prompt: add a truck on the street
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_511_seed1234_grid.png
+index: 512
+prompt: remove the trees
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_512_seed1234_grid.png
+index: 513
+prompt: change the teddy bear into a stuffed action figure toy
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_513_seed1234_grid.png
+index: 514
+prompt: let a child play nearby
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_514_seed1234_grid.png
+index: 515
+prompt: add a cat on the top of a counter
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_515_seed1234_grid.png
+index: 516
+prompt: change the yellow lights to white lights
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_516_seed1234_grid.png
+index: 517
+prompt: add a champagne bottle
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_517_seed1234_grid.png
+index: 518
+prompt: remove that sink
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_518_seed1234_grid.png
+index: 519
+prompt: The bed should be red.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_519_seed1234_grid.png
+index: 520
+prompt: Put a pile of shoes next to the bed.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_520_seed1234_grid.png
+index: 521
+prompt: Could we have a window next to the bed?
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_521_seed1234_grid.png
+index: 522
+prompt: Make the toilet pink.
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_522_seed1234_grid.png
+index: 523
+prompt: remove the apple
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_523_seed1234_grid.png
+index: 524
+prompt: give the man a jacket
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_524_seed1234_grid.png
+index: 525
+prompt: swap the bike for a motorcycle
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_525_seed1234_grid.png
+index: 526
+prompt: make the cat's nose black
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_526_seed1234_grid.png
+index: 527
+prompt: have a team of sled dogs pulling the snowboarder
+grid: results/magicbrush_generalization_maskdiff/strategy_cplus/strategy_c_final_epoch_0010_step_002560_magicbrush_dev_527_seed1234_grid.png

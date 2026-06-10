@@ -62,16 +62,41 @@ def checkpoint_paths(checkpoint_dir, step=None, checkpoint_tag=None):
     return checkpoint_dir / f"{plain_prefix}_conv_in.pt", checkpoint_dir / f"{plain_prefix}_lora"
 
 
-def load_strategy_a_pipeline(model_name, checkpoint_dir, step, checkpoint_tag, device, dtype):
-    pipe = load_base_pipeline(model_name, device, dtype)
-    expand_unet_conv_in(pipe.unet, new_in_channels=9)
+def summarize_strategy_a_checkpoints(checkpoint_dir, limit=12):
+    checkpoint_dir = Path(checkpoint_dir)
+    if not checkpoint_dir.exists():
+        return f"checkpoint directory does not exist: {checkpoint_dir}"
 
+    entries = sorted(checkpoint_dir.glob("strategy_a_*"))
+    if not entries:
+        return f"no Strategy A checkpoint files found under: {checkpoint_dir}"
+
+    shown = "\n".join(f"  - {path.name}" for path in entries[:limit])
+    remaining = len(entries) - limit
+    if remaining > 0:
+        shown += f"\n  ... and {remaining} more"
+    return f"available Strategy A checkpoint entries under {checkpoint_dir}:\n{shown}"
+
+
+def load_strategy_a_pipeline(model_name, checkpoint_dir, step, checkpoint_tag, device, dtype):
+    checkpoint_dir = Path(checkpoint_dir)
     conv_path, lora_dir = checkpoint_paths(checkpoint_dir, step, checkpoint_tag)
 
+    missing = []
     if not conv_path.exists():
-        raise FileNotFoundError(conv_path)
+        missing.append(f"conv_in weights: {conv_path}")
     if not lora_dir.exists():
-        raise FileNotFoundError(lora_dir)
+        missing.append(f"LoRA directory: {lora_dir}")
+    if missing:
+        raise FileNotFoundError(
+            "Incomplete Strategy A checkpoint.\n"
+            + "\n".join(f"Missing {item}" for item in missing)
+            + "\n"
+            + summarize_strategy_a_checkpoints(checkpoint_dir)
+        )
+
+    pipe = load_base_pipeline(model_name, device, dtype)
+    expand_unet_conv_in(pipe.unet, new_in_channels=9)
 
     checkpoint = torch.load(conv_path, map_location="cpu")
     pipe.unet.conv_in.load_state_dict(checkpoint["conv_in"])
